@@ -92,6 +92,7 @@ design-tips/
 - 2026-10-30：改造为多软件库 `design-tips`，docs 按软件分区，首个 Illustrator 主题入库。
 - 2026-11-12：接入 repo-kit `knowledge` profile，统一页面契约与生成索引，AGENTS 拆出 `rules/`。
 - 2026-11-24：新增 After Effects 分区与首个 AE 条目；CI 去掉 PR path 过滤，避免 required check 被跳过。
+- 2026-12-08：升级 repo-kit 2.10.0 / 规范 3.0.0，重建生成物并回填盘点表。
 
 ## 官方参考源
 

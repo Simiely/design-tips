@@ -2,6 +2,13 @@
 
 所有值得记录的变化都列在这里。
 
+## [0.11.0] - 2026-12-08
+### 维护（机器层升级）
+- repo-kit 2.7.0 → 2.10.0，`spec_version` 2.1.3 → 3.0.0（knowledge-base 单项目规范 v3）。
+- `schema/taxonomy.json` 词表版本同步 2.10.0；`generate.py --write` 重建生成物（仅 AGENTS 词表版本行变化）。
+- 安装器换成 2.10.0（2.9.1 起修复 BOM；安装器不自我分发，按上游说明覆盖后重跑刷新锁哈希）。
+- `docs/index.md` 补 `last_reviewed`；三查 PASS（REPO / GENERATE / KIT LOCK）。
+
 ## [0.10.0] - 2026-12-08
 ### 新增（跨软件通用第 2 篇）
 - `docs/common/图标动效Lottie制作.md` —— 图标 SVG → HTML 调帧基准页 → Lottie JSON 的完整链路：
