@@ -12,11 +12,12 @@
 
 ## 软件索引
 
-### 跨软件通用（1 篇）→ docs/common/
+### 跨软件通用（2 篇）→ docs/common/
 
 | # | 主题 | 一句话 |
 |---|---|---|
 | 1 | [动图 WebP 无缝循环重制](docs/common/动图WebP无缝循环.md) | "填满即重置"的动图 → 数学上无缝的循环：探针反推环径/描边/配色，SDF 重画，接缝量化验收（1.01× 普通帧步长） |
+| 2 | [图标动效 Lottie 制作](docs/common/图标动效Lottie制作.md) | 图标 SVG → 调帧 HTML 基准页 → Lottie JSON：按部件拆分、预合成单 Alpha 蒙版、保持帧防漂移，逐帧 1:1 验收 |
 
 ### Figma（4 篇）→ docs/figma/
 
