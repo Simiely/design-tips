@@ -19,6 +19,8 @@ related: []
 
 | 目标 id / 技能 | 来源 id | 关系 | 来源页面 |
 |---|---|---|---|
+| `docs.common.icon-motion-lottie-canvas-speed` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | see-also | `docs/common/图标动效Lottie制作.md` |
+| `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | see-also | `docs/common/图标动效Lottie制作.md` |
 | `docs.figma.comment-layout` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | see-also | `docs/figma/导航速查.md` |
 | `docs.figma.quick-locate` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | see-also | `docs/figma/导航速查.md` |
 | `docs.figma.text-link-navigation` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | see-also | `docs/figma/导航速查.md` |

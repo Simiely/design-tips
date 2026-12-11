@@ -11,7 +11,9 @@ topics: [design, automation]
 source_type: doc
 source: docs/index.md
 last_reviewed: 2026-12-08
-related: []
+related:
+  - docs.common.icon-motion-lottie-canvas-speed:see-also
+  - docs.common.icon-motion-lottie-verify:see-also
 ---
 # 图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原
 
