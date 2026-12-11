@@ -25,6 +25,7 @@ related: []
 | [Figma SVG 导入 AE 分层：语义分组、去透明边、居中锚点与可编辑文本](../after-effects/SVG导入AE分层.md) | note | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | note | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie：画布方形裁切与速度只写在 fr](../common/图标动效Lottie画布与速度.md) | standard | active | @simiely | normal | `docs/index.md` |
+| [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | standard | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | note | active | @simiely | normal | `docs/index.md` |
 | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | note | active | @simiely | normal | `scripts/common/loop_webp.py` |
 | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | note | active | @simiely | normal | `https://help.figma.com/hc/en-us/articles/360041547853` |
@@ -47,6 +48,7 @@ related: []
 | `docs.after-effects.svg-to-ae-layers` | [Figma SVG 导入 AE 分层：语义分组、去透明边、居中锚点与可编辑文本](../after-effects/SVG导入AE分层.md) | how-to | note | active |
 | `docs.common.icon-motion-lottie` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | how-to | note | active |
 | `docs.common.icon-motion-lottie-canvas-speed` | [图标动效 Lottie：画布方形裁切与速度只写在 fr](../common/图标动效Lottie画布与速度.md) | how-to | standard | active |
+| `docs.common.icon-motion-lottie-delivery` | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | how-to | standard | active |
 | `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | how-to | note | active |
 | `docs.common.webp-seamless-loop` | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | how-to | note | active |
 | `docs.figma.comment-layout` | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | how-to | note | active |
