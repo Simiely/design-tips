@@ -1,6 +1,6 @@
 # AGENTS.md · design-tips 项目规则
 
-> 📌 **文档基线**：2026-12-11（`c45a8be`）kit 2.10.0 / 规范 3.0.0；升级机器层后重新生成
+> 📌 **文档基线**：2026-12-17（`df37a2b`）kit 2.10.0 / 规范 3.0.0；升级机器层后重新生成
 > **更新文档/代码后，请更新此行**（日期 + 新 commit hash），并在 CHANGELOG 追加版本
 
 本仓库整理**平面设计软件**实战技巧，按软件分区 `docs/<软件>/`，脚本在 `scripts/<软件>/`。
@@ -37,8 +37,8 @@ pwsh tools/update-repo-kit.ps1 -Check
 
 ## 当前规模
 
-- 页面：13（critical=0）
-- 按 type：how-to=11, reference=2
+- 页面：14（critical=0）
+- 按 type：how-to=12, reference=2
 - 词表版本：2.10.0
 
 ## 边界
