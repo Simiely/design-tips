@@ -23,10 +23,13 @@ related: []
 | 页面 | kind | status | owner | tier | source |
 |---|---|---|---|---|---|
 | [Figma SVG 导入 AE 分层：语义分组、去透明边、居中锚点与可编辑文本](../after-effects/SVG导入AE分层.md) | note | active | @simiely | normal | `docs/index.md` |
+| [跨语言同种子：JS 与 Python 逐位一致的随机数与值噪声](../common/跨端确定性随机.md) | note | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | note | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie：画布方形裁切与速度只写在 fr](../common/图标动效Lottie画布与速度.md) | standard | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | standard | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | note | active | @simiely | normal | `docs/index.md` |
+| [程序化动画运动模糊：重影叠加是错的，方向性模糊才对](../common/程序化动画运动模糊.md) | note | active | @simiely | normal | `docs/index.md` |
+| [序列帧转视频：尺寸被宏块改写与 alpha 静默丢失](../common/视频导出尺寸与透明坑.md) | note | active | @simiely | normal | `docs/index.md` |
 | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | note | active | @simiely | normal | `scripts/common/loop_webp.py` |
 | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | note | active | @simiely | normal | `https://help.figma.com/hc/en-us/articles/360041547853` |
 | [编辑模式：快速定位](../figma/编辑模式快速定位.md) | note | active | @simiely | normal | `docs/figma/导航速查.md` |
@@ -46,10 +49,13 @@ related: []
 | id | 标题 | type | kind | status |
 |---|---|---|---|---|
 | `docs.after-effects.svg-to-ae-layers` | [Figma SVG 导入 AE 分层：语义分组、去透明边、居中锚点与可编辑文本](../after-effects/SVG导入AE分层.md) | how-to | note | active |
+| `docs.common.cross-lang-deterministic-rng` | [跨语言同种子：JS 与 Python 逐位一致的随机数与值噪声](../common/跨端确定性随机.md) | how-to | note | active |
 | `docs.common.icon-motion-lottie` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | how-to | note | active |
 | `docs.common.icon-motion-lottie-canvas-speed` | [图标动效 Lottie：画布方形裁切与速度只写在 fr](../common/图标动效Lottie画布与速度.md) | how-to | standard | active |
 | `docs.common.icon-motion-lottie-delivery` | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | how-to | standard | active |
 | `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | how-to | note | active |
+| `docs.common.procedural-motion-blur` | [程序化动画运动模糊：重影叠加是错的，方向性模糊才对](../common/程序化动画运动模糊.md) | how-to | note | active |
+| `docs.common.video-export-size-alpha` | [序列帧转视频：尺寸被宏块改写与 alpha 静默丢失](../common/视频导出尺寸与透明坑.md) | how-to | note | active |
 | `docs.common.webp-seamless-loop` | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | how-to | note | active |
 | `docs.figma.comment-layout` | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | how-to | note | active |
 | `docs.figma.navigation-quickref` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | reference | note | active |
