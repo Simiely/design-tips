@@ -55,6 +55,9 @@ def pack(seq_dir, out_json, w, h, fr, name=None):
         "ddd": 0, "assets": assets,
         "layers": [{
             "ddd": 0, "ind": 1, "ty": 0, "nm": name, "refId": "sequence_0", "sr": 1,
+            # 顶层层必须带 w/h（= 画布尺寸）：缺这两个字段，严格实现（lottie-web 等）
+            # 会把预合成当 0x0，表现为"帧数对、画布对、一帧不画"
+            "w": w, "h": h,
             "ks": {
                 "o": {"a": 0, "k": 100, "ix": 11}, "r": {"a": 0, "k": 0, "ix": 10},
                 "p": {"a": 0, "k": [w / 2, h / 2, 0], "ix": 2},
@@ -88,6 +91,10 @@ def verify(seq_dir, json_path):
     for a in seq[:1]:
         if (a.get("w"), a.get("h")) != (root["w"], root["h"]):
             problems.append("资源尺寸与画布不符: %sx%s" % (a.get("w"), a.get("h")))
+    top = (root.get("layers") or [{}])[0]
+    if top.get("ty") == 0 and (top.get("w"), top.get("h")) != (root["w"], root["h"]):
+        problems.append("顶层预合成缺 w/h 或与画布不符: %sx%s（严格播放器会渲染为空白）"
+                        % (top.get("w"), top.get("h")))
     print("校验 %s: 帧 %d / op %d / fr %s / %dx%d -> %s"
           % (json_path, len(files), root["op"], root["fr"], root["w"], root["h"],
              "OK" if not problems else "; ".join(problems)))

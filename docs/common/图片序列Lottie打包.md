@@ -30,7 +30,8 @@ related: []
 根层只有一个 `ty:0` 预合成层，指向 `sequence_0`；`sequence_0` 里是 N 个逐帧显示的图片层。
 
 ```text
-layers[0]      ty:0  refId:"sequence_0"  ip:0 op:N   ks.p/a = [w/2, h/2, 0]
+layers[0]      ty:0  refId:"sequence_0"  ip:0 op:N
+               w/h = 画布宽高（必须写，见坑⑤）  ks.p/a = [w/2, h/2, 0]
 assets[0..N-1] 图片资源  id:"imgSeq_i"  t:"seq"  e:1  w/h  u:""  p:"data:application/octet-stream;base64,…"
 assets[N]     预合成    id:"sequence_0"  layers:[ N 个 ty:2 ]
    └─ 第 i 层： refId:"imgSeq_i"  ip:i  op:i+1  st:i  sr:1  bm:0
@@ -39,13 +40,15 @@ assets[N]     预合成    id:"sequence_0"  layers:[ N 个 ty:2 ]
 
 - 帧切换靠 `ip/op` 各占一帧，**不用关键帧**；`op` 左闭右开，总 `op` = 帧数。
 - 图片放 `p` 的 data URI、`u` 留空串即可自包含（对照件写 `images/` 也只是占位，实际不读盘）。
-- 根 `fr` 是唯一速度字段；`w/h` 写整数；`ip:0`。
+- 根 `fr` 是唯一速度字段；根与**顶层层**都要写 `w/h`（整数，等于画布）；`ip:0`。
+- 顶层层 `cl`/`sc`/`completed` 可不写：实测加上 `cl`+`sc`+`completed` 反而让 lottie-web 抛错。
 
 ### 生成与对账
 
 1. 渲染帧按 `名字_000.png` 三位补零排序，顺序即播放顺序。
 2. 打包：逐帧 base64 内嵌，`op` 取帧数。
-3. **对账**：对每个 `assets[i].p` 解 base64 求 SHA256，与磁盘同名 PNG 比；同时校验 `op == 图片资源数 == 磁盘帧数`、`w/h`、`fr`。
+3. **对账**：对每个 `assets[i].p` 解 base64 求 SHA256，与磁盘同名 PNG 比；同时校验 `op == 图片资源数 == 磁盘帧数`、根与顶层层 `w/h`、`fr`。
+4. **实播**：哈希对账只证明"图放对了"，不证明"能播"。用 lottie-web（canvas 渲染器）把容器设成素材原生尺寸，**逐帧**统计 `alpha>8` 的像素数；正常素材应呈现"两头淡、中间重"的曲线，全程为 0 即结构有问题。
 4. 一个模式有多套序列（前/后景）时，每套一个 JSON，各自对账；隐藏不用的那套**留盘但不打包**。
 
 脚本：[lottie_imgseq.py](../../scripts/common/lottie_imgseq.py)（打包 + 对账一条命令）。
@@ -69,6 +72,13 @@ assets[N]     预合成    id:"sequence_0"  layers:[ N 个 ty:2 ]
 - 症状：`p.stdin.write` 抛 `OSError: [Errno 22] Invalid argument`，目标文件变小或打不开。
 - 根因：目标文件被占用，ffmpeg 起不来，管道断开。
 - 规避：先写 `_new.mp4`，校验通过再 `os.replace`；替换失败就提示关播放器，不要原地覆盖。
+
+### ⑤ 顶层预合成层缺 `w`/`h` → 哈希全对、画面全空
+
+- 症状：JSON 能被解析，`op`/`w`/`h`/帧数都对，但严格实现（lottie-web 等）渲染出来一帧都没有；自定义播放器却正常。
+- 根因：`ty:0` 预合成层没写 `w`/`h`，严格实现拿不到预合成尺寸，按 0×0 处理。
+- 排查手法：逐帧统计不透明像素；再做单项字段二分（一次只加一个字段），实测"仅补顶层 `w/h`"即可恢复，其它字段（`u`、`sc`、`completed`、内联 `layers`、`ks` 形状、资源顺序）单独加都无效。
+- 规避：生成时就把顶层层 `w/h` 写成画布尺寸；`verify` 里加断言。
 
 ### ④ 批量清理按"超出帧数删除"，源为空时把目标全删
 
