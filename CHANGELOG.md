@@ -2,6 +2,13 @@
 
 所有值得记录的变化都列在这里。
 
+## [0.15.0] - 2026-12-21
+
+### 新增（跨软件通用第 7、8 篇）
+- `docs/common/图标动效Lottie左右适配.md` —— 车机左右舵（LHD/RHD）两版 Lottie 图标批量适配：按功能分三类（整体镜像 / 仅时序换色序 / 不需镜像）；仅时序按几何列配对交换 `st.c`/`fl.c`、`ks.o`、`ef`；整体镜像中局部不翻的斜线用反向再镜像（`p.x = 2*cx - p.x`、`s.x` 取负）；附 4 坑（深色版 `ef` 涂白、斜线被翻、包预合成空白、无头帧号恒 0）。
+- `docs/common/图标动效Lottie本地对比页.md` —— 离线 HTML 对比/确认页：Lottie JSON 包成 `window.__LOTTIE[i]` 的 JS 绕开 file:// 跨域；结论（需要做/不需要做、镜像方式）内嵌 HTML 作默认值；改动经 `marks.js`（`window.__SAVED__`）+ `showDirectoryPicker` 写回分享（仅 Chrome/Edge 桌面）；附 3 坑（点击不播放的 key 错位、区块间距被 `:first-child` 覆盖、标注只在 localStorage）。
+- `README.md`、`docs/index.md` 跨软件通用表同步（6 篇 → 8 篇）；`DEVELOPMENT.md` 关键问题追加 3 条。
+
 ## [0.14.1] - 2026-12-18
 
 ### 修正（0.14.0 遗漏）
