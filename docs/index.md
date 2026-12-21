@@ -31,6 +31,8 @@ related: []
 - [图标动效 Lottie：像素级验收](common/图标动效Lottie验收.md) — 无头渲染求墨迹包围盒做 4 倍测量；36 帧网格逐像素比对“交付文件 = 页面播放”；先验墨迹数量再谈 0 差异
 - [图标动效 Lottie：交付规范](common/图标动效Lottie交付规范.md) — 空对象统一变换、蒙版与被裁层同变换；白名单、命名版本、配色深拷贝、预览页与交付目录规则
 - [图片序列 Lottie 打包](common/图片序列Lottie打包.md) — 逐帧 PNG → 单文件 Lottie：`t:"seq"` 图片资源 + `sequence_0` 预合成、每帧 ip/op 各占一帧；SHA256 逐帧对账；坑：坐标重复变换、非整画布顶对齐、占用中覆盖、按数量清理
+- [图标动效 Lottie 左右适配](common/图标动效Lottie左右适配.md) — LHD/RHD 两版：整体镜像 / 仅时序换色序 / 不需镜像；深色版 `ef` 一起换、斜线反向再镜像
+- [图标动效 Lottie 本地对比确认页](common/图标动效Lottie本地对比页.md) — file:// 下 JSON 包成 JS、结论内嵌 HTML、`marks.js` + `showDirectoryPicker` 写回分享
 
 ## Figma
 

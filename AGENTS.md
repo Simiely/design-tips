@@ -37,8 +37,8 @@ pwsh tools/update-repo-kit.ps1 -Check
 
 ## 当前规模
 
-- 页面：14（critical=0）
-- 按 type：how-to=12, reference=2
+- 页面：16（critical=0）
+- 按 type：how-to=14, reference=2
 - 词表版本：2.10.0
 
 ## 边界

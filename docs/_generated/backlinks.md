@@ -22,6 +22,8 @@ related: []
 | `docs.common.icon-motion-lottie` | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | see-also | `docs/common/图标动效Lottie交付规范.md` |
 | `docs.common.icon-motion-lottie-canvas-speed` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | see-also | `docs/common/图标动效Lottie制作.md` |
 | `docs.common.icon-motion-lottie-canvas-speed` | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | see-also | `docs/common/图标动效Lottie交付规范.md` |
+| `docs.common.icon-motion-lottie-delivery` | [图标动效 Lottie 左右适配：整体镜像 / 仅时序换色序 / 不需镜像](../common/图标动效Lottie左右适配.md) | see-also | `docs/common/图标动效Lottie左右适配.md` |
+| `docs.common.icon-motion-lottie-review-page` | [图标动效 Lottie 左右适配：整体镜像 / 仅时序换色序 / 不需镜像](../common/图标动效Lottie左右适配.md) | see-also | `docs/common/图标动效Lottie左右适配.md` |
 | `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie 制作：SVG 拆件 → 调帧页 → JSON 逐帧还原](../common/图标动效Lottie制作.md) | see-also | `docs/common/图标动效Lottie制作.md` |
 | `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie 交付规范：图层结构、白名单、命名与配色](../common/图标动效Lottie交付规范.md) | see-also | `docs/common/图标动效Lottie交付规范.md` |
 | `docs.figma.comment-layout` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | see-also | `docs/figma/导航速查.md` |

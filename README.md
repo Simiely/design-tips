@@ -12,7 +12,7 @@
 
 ## 软件索引
 
-### 跨软件通用（6 篇）→ docs/common/
+### 跨软件通用（8 篇）→ docs/common/
 
 | # | 主题 | 一句话 |
 |---|---|---|
@@ -22,6 +22,8 @@
 | 4 | [图标动效 Lottie：像素级验收](docs/common/图标动效Lottie验收.md) | 无头渲染求墨迹包围盒做 4 倍测量；36 帧网格逐像素比对“交付文件 = 页面播放”；先验墨迹数量再谈 0 差异 |
 | 5 | [图标动效 Lottie：交付规范](docs/common/图标动效Lottie交付规范.md) | 空对象统一变换、蒙版与被裁层同变换；可移植性白名单；命名与版本、配色深拷贝；预览页与交付目录规则 |
 | 6 | [图片序列 Lottie 打包](docs/common/图片序列Lottie打包.md) | 逐帧 PNG → 单文件 Lottie：N 个 `t:"seq"` 图片资源 + `sequence_0` 预合成，每帧 ip/op 各占一帧；SHA256 逐帧对账，含坐标重复变换等 4 坑 |
+| 7 | [图标动效 Lottie 左右适配](docs/common/图标动效Lottie左右适配.md) | LHD/RHD 两版图标按功能分三类：方位部件整体镜像、对称档位只对调高亮颜色顺序（含深色版填充效果 `ef`）、无关图标不动；局部斜线反向再镜像 |
+| 8 | [图标动效 Lottie 本地对比确认页](docs/common/图标动效Lottie本地对比页.md) | 离线 HTML 对比页：JSON 包成 JS 绕开 file:// 跨域、结论内嵌 HTML 作默认值、改动经 `marks.js` + `showDirectoryPicker` 写回分享 |
 
 ### Figma（4 篇）→ docs/figma/
 
