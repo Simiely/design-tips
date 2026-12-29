@@ -119,6 +119,7 @@ design-tips/
 - 2026-11-12：接入 repo-kit `knowledge` profile，统一页面契约与生成索引，AGENTS 拆出 `rules/`。
 - 2026-11-24：新增 After Effects 分区与首个 AE 条目；CI 去掉 PR path 过滤，避免 required check 被跳过。
 - 2026-12-08：升级 repo-kit 2.10.0 / 规范 3.0.0，重建生成物并回填盘点表。
+- 2026-12-29：新增跨软件通用第 7 篇《图标动效 Lottie：左右舵与几何批量改造》（PDF 基准 + comp 映射、柱体只拉中间段、预合成裁剪补偿、右舵重建、trim 方向与探针验收）。
 
 ## 官方参考源
 

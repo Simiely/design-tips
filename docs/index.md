@@ -9,7 +9,7 @@ owner: "@simiely"
 topics: [design]
 source_type: doc
 source: README.md
-last_reviewed: 2026-12-08
+last_reviewed: 2026-12-29
 related: []
 ---
 # 文档索引
@@ -31,6 +31,7 @@ related: []
 - [图标动效 Lottie：像素级验收](common/图标动效Lottie验收.md) — 无头渲染求墨迹包围盒做 4 倍测量；36 帧网格逐像素比对“交付文件 = 页面播放”；先验墨迹数量再谈 0 差异
 - [图标动效 Lottie：交付规范](common/图标动效Lottie交付规范.md) — 空对象统一变换、蒙版与被裁层同变换；白名单、命名版本、配色深拷贝、预览页与交付目录规则
 - [图片序列 Lottie 打包](common/图片序列Lottie打包.md) — 逐帧 PNG → 单文件 Lottie：`t:"seq"` 图片资源 + `sequence_0` 预合成、每帧 ip/op 各占一帧；SHA256 逐帧对账；坑：坐标重复变换、非整画布顶对齐、占用中覆盖、按数量清理
+- [图标动效 Lottie：左右舵与几何批量改造](common/图标动效Lottie左右舵与几何改造.md) — PDF 基准坐标换算 comp；柱体只拉长中间段保圆角并补偿预合成裁剪框；右舵按坐标重建 `RTL-<原名>.json`；trim 方向关键帧与探针验收
 
 ## Figma
 
