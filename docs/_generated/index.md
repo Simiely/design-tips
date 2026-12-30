@@ -29,6 +29,7 @@ related: []
 | [图标动效 Lottie：左右舵与几何批量改造（柱高、斜线、动效方向）](../common/图标动效Lottie左右舵与几何改造.md) | standard | active | @simiely | normal | `docs/index.md` |
 | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | note | active | @simiely | normal | `docs/index.md` |
 | [图片序列 Lottie：PNG 帧打包成单文件 JSON 的字段清单与逐帧校验](../common/图片序列Lottie打包.md) | standard | active | @simiely | normal | `docs/index.md` |
+| [视频叠加层无缝循环：程序化雨层叠在循环底片上](../common/视频叠加层无缝循环.md) | note | active | @simiely | normal | `docs/index.md` |
 | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | note | active | @simiely | normal | `scripts/common/loop_webp.py` |
 | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | note | active | @simiely | normal | `https://help.figma.com/hc/en-us/articles/360041547853` |
 | [编辑模式：快速定位](../figma/编辑模式快速定位.md) | note | active | @simiely | normal | `docs/figma/导航速查.md` |
@@ -54,6 +55,7 @@ related: []
 | `docs.common.icon-motion-lottie-rtl-geometry` | [图标动效 Lottie：左右舵与几何批量改造（柱高、斜线、动效方向）](../common/图标动效Lottie左右舵与几何改造.md) | how-to | standard | active |
 | `docs.common.icon-motion-lottie-verify` | [图标动效 Lottie：像素级验收（4 倍测量 + 36 帧一致性）](../common/图标动效Lottie验收.md) | how-to | note | active |
 | `docs.common.image-sequence-lottie` | [图片序列 Lottie：PNG 帧打包成单文件 JSON 的字段清单与逐帧校验](../common/图片序列Lottie打包.md) | how-to | standard | active |
+| `docs.common.video-overlay-seamless-loop` | [视频叠加层无缝循环：程序化雨层叠在循环底片上](../common/视频叠加层无缝循环.md) | how-to | note | active |
 | `docs.common.webp-seamless-loop` | [动图 WebP 无缝循环重制（设计资产逆向）](../common/动图WebP无缝循环.md) | how-to | note | active |
 | `docs.figma.comment-layout` | [评论排布：避免评论簇/合并](../figma/评论排布技巧.md) | how-to | note | active |
 | `docs.figma.navigation-quickref` | [导航速查（Figma 完整汇总）](../figma/导航速查.md) | reference | note | active |
