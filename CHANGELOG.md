@@ -2,6 +2,15 @@
 
 所有值得记录的变化都列在这里。
 
+## [0.16.0] - 2026-12-30
+
+### 新增（跨软件通用第 8 篇）
+- `docs/common/视频叠加层无缝循环.md` —— 循环视频上叠程序化图层（雨丝 / 粒子）：叠加层写成 `t mod T` 纯函数（每滴周期数取整，改任何参数仍严格循环）、预览由 `requestVideoFrameCallback` 的 `meta.mediaTime` 驱动（不用 `currentTime`）、导出逐帧 seek + 同帧号渲染 + 内联编码器（h264-mp4-encoder 或 WebCodecs + webm-muxer）、循环自检两数验收（首尾逐像素最大差 0、接缝步进 ×1.01）；含 4 坑：回绕错一帧、暂停拖进度条旧帧、保存副本双份 base64、底片体积决定单文件大小。
+- `README.md` 跨软件通用表 7 → 8 篇、`docs/index.md` 导航、`DEVELOPMENT.md` 关键问题与历史沿革、`schema/agents.template.md` 基线行同步；生成索引由 `generate.py --write` 重建。
+
+### 验证
+- `check_repo.py --root .`、`generate.py --root . --check`、`update-repo-kit.ps1 -Check` 通过；结论来自单文件雨层编辑器（`雨雾静寂-程序化雨.html`）与 `procedural-drawing-lab` 的 `procedural-rain` 实测。
+
 ## [0.15.0] - 2026-12-29
 
 ### 新增（跨软件通用第 7 篇）
